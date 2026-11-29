@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi, I am Isha!
 
-<!--
-**Isha1382/Isha1382** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About Me
 
-Here are some ideas to get you started:
+- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2026-30)
+- Currently learning: Python, Linux shell scripting, Git and GitHub workflows
+- Interested in: Software Development, Web Development, Artificial Intelligence, and problem solving 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technical Skills
+
+Category| Technologies
+Languages| Python (Beginner), HTML, CSS, JavaScript(Beginner), Bash/Shell Scripting
+Tools| Git, GitHub, VS Code, Linux Terminal
+Concepts| File Systems, Git Workflows, Markdown, Basic Web Development, Problem Solving
+
+Currently Working On
+
+- Semester 1 lab projects and developing programming skills
+
+Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/isha-669902430
+- Email: official.isha1982@gmail.com
